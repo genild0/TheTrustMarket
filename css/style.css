@@ -1,0 +1,593 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #1a1a1a;
+    background: #F8F9FA;
+}
+
+/* ── Navbar ── */
+.navbar {
+    background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.3rem;
+    color: white !important;
+    letter-spacing: 0.5px;
+}
+
+.navbar .nav-link {
+    color: rgba(255,255,255,0.85) !important;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #F4A620 !important;
+}
+
+.ttm-logo {
+    background: #C0392B;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-weight: 700;
+    margin-right: 6px;
+    letter-spacing: 1px;
+}
+
+.btn-register {
+    background: #F4A620 !important;
+    color: #1a1a1a !important;
+    border-radius: 20px;
+    padding: 5px 18px !important;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn-register:hover {
+    background: #C0392B !important;
+    color: white !important;
+}
+
+/* ── Hero ── */
+.hero {
+    background: linear-gradient(135deg, #C0392B, #922b21);
+    color: white;
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero .btn {
+    position: relative;
+    z-index: 2;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 500px;
+    height: 500px;
+    background: rgba(244,166,32,0.1);
+    border-radius: 50%;
+    pointer-events: none;
+    animation: floatCircle 8s ease-in-out infinite;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #F4A620;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+/* ── Buttons ── */
+.btn-primary {
+    background: #C0392B;
+    border-color: #C0392B;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background: #F4A620;
+    border-color: #F4A620;
+    color: #1a1a1a;
+    transform: translateY(-1px);
+}
+
+.btn-outline-primary {
+    border-color: #C0392B;
+    color: #C0392B;
+    font-weight: 600;
+}
+
+.btn-outline-primary:hover {
+    background: #C0392B;
+    border-color: #C0392B;
+    color: white;
+}
+
+/* ── Features ── */
+.features {
+    background: white;
+}
+
+.feature-card {
+    background: #f8f9fa;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-top: 4px solid #C0392B;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
+
+.feature-card i {
+    color: #F4A620;
+}
+
+.feature-card h4 {
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+
+.listing-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+    overflow: hidden;
+}
+
+.listing-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
+
+.listing-card .card-footer {
+    background: white;
+    border-top: 1px solid #f0f0f0;
+}
+
+.price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #C0392B;
+}
+
+
+.auth-section {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 40px 0;
+    background: #F8F9FA;
+}
+
+.auth-card {
+    background: white;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.1);
+    border-top: 4px solid #C0392B;
+}
+
+.ttm-logo-lg {
+    background: #C0392B;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.input-group-text {
+    background: #C0392B;
+    color: white;
+    border-color: #C0392B;
+}
+
+.form-control:focus {
+    border-color: #C0392B;
+    box-shadow: 0 0 0 0.2rem rgba(192,57,43,0.15);
+}
+
+.auth-card a {
+    color: #C0392B;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-card a:hover {
+    color: #F4A620;
+}
+
+/* ── Listings Header ── */
+.listings-header {
+    background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+    color: white;
+}
+
+.listings-header h2 {
+    font-weight: 700;
+}
+
+/* ── Filter Card ── */
+.filter-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    border-top: 4px solid #F4A620;
+}
+
+/* ── Listing Detail ── */
+.listing-detail-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    border-top: 4px solid #C0392B;
+}
+
+.price-lg {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #C0392B;
+}
+
+.seller-avatar i {
+    color: #C0392B;
+}
+
+.review-card {
+    background: #f8f9fa;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    border-left: 4px solid #F4A620;
+}
+
+/* ── Messages ── */
+.messages-container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    min-height: 600px;
+    overflow: hidden;
+}
+
+.conversations-list {
+    border-right: 1px solid #f0f0f0;
+}
+
+.conversation-item {
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.conversation-item:hover {
+    background: #f8f9fa;
+}
+
+.conversation-item.active {
+    background: #fff5f5;
+    border-left: 4px solid #C0392B;
+}
+
+.unread-conv {
+    background: #fff5f5;
+    border-left: 3px solid #C0392B;
+}
+
+.chat-messages {
+    height: 450px;
+    overflow-y: auto;
+    background: #f8f9fa;
+}
+
+.message-bubble {
+    max-width: 70%;
+    padding: 10px 15px;
+    border-radius: 15px;
+    display: inline-block;
+}
+
+.message-received .message-bubble {
+    background: white;
+    border-radius: 15px 15px 15px 0;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.08);
+}
+
+.message-sent {
+    text-align: right;
+}
+
+.message-sent .message-bubble {
+    background: #C0392B;
+    color: white;
+    border-radius: 15px 15px 0 15px;
+}
+
+/* ── Admin ── */
+.admin-sidebar {
+    min-height: 100vh;
+    width: 250px;
+    background: linear-gradient(180deg, #1a1a1a, #2d2d2d);
+    flex-shrink: 0;
+}
+
+.admin-link {
+    color: rgba(255,255,255,0.75) !important;
+    border-radius: 8px;
+    padding: 10px 15px !important;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.admin-link:hover, .admin-link.active {
+    background: rgba(192,57,43,0.3) !important;
+    color: #F4A620 !important;
+}
+
+.admin-content {
+    background: #f8f9fa;
+    min-height: 100vh;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    color: #1a1a1a;
+    border-top: 4px solid #C0392B;
+    transition: transform 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+}
+
+.stat-card i {
+    color: #F4A620;
+}
+
+.stat-danger {
+    border-top-color: #e74c3c !important;
+}
+
+.report-item {
+    background: #f8f9fa;
+    border-radius: 10px;
+    border-left: 4px solid #F4A620;
+}
+
+/* ── Checkout ── */
+.payment-option {
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.payment-option:hover {
+    border-color: #C0392B;
+}
+
+.active-payment {
+    border-color: #C0392B;
+    background: #fff5f5;
+}
+
+.transaction-status {
+    background: #f8f9fa;
+    border-radius: 10px;
+    border-left: 4px solid #C0392B;
+}
+
+/* ── User Cards ── */
+.user-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-top: 4px solid #C0392B;
+}
+
+.user-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+}
+
+/* ── Footer ── */
+.footer {
+    background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+    color: rgba(255,255,255,0.8);
+}
+
+.footer a {
+    color: #F4A620;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer a:hover {
+    color: white;
+}
+
+/* ── Pagination ── */
+.page-link {
+    color: #C0392B;
+    border-color: #e0e0e0;
+}
+
+.page-link:hover {
+    background: #C0392B;
+    color: white;
+    border-color: #C0392B;
+}
+
+.page-item.active .page-link {
+    background: #C0392B;
+    border-color: #C0392B;
+}
+
+/* ── Nav Tabs ── */
+.nav-tabs .nav-link {
+    color: #1a1a1a;
+    font-weight: 500;
+}
+
+.nav-tabs .nav-link.active {
+    color: #C0392B;
+    border-bottom: 3px solid #C0392B;
+    font-weight: 600;
+}
+
+/* ── Badges ── */
+.badge {
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+/* ── Responsive Admin ── */
+@media (max-width: 768px) {
+    .admin-sidebar {
+        display: none;
+        width: 100%;
+        min-height: auto;
+    }
+
+    .admin-sidebar.show {
+        display: block;
+    }
+
+    .admin-content {
+        width: 100% !important;
+    }
+
+    .d-flex {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .messages-container {
+        min-height: 400px;
+    }
+
+    .chat-messages {
+        height: 300px;
+    }
+}
+
+@media (max-width: 576px) {
+    .auth-card {
+        padding: 25px;
+    }
+
+    .hero {
+        padding: 60px 0;
+    }
+}
+
+/* ── Button Ripple Effect ── */
+.btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.ripple-effect {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: rgba(255,255,255,0.6);
+    border-radius: 50%;
+    transform: scale(0);
+    animation: ripple 0.6s linear;
+    pointer-events: none;
+}
+
+@keyframes ripple {
+    to {
+        transform: scale(12);
+        opacity: 0;
+    }
+}
+
+/* ── Hero Entrance Animation ── */
+.hero h1,
+.hero p,
+.hero .btn {
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.hero p {
+    animation-delay: 0.2s;
+}
+
+.hero .btn {
+    animation-delay: 0.4s;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ── Floating Hero Circle ── */
+@keyframes floatCircle {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* ── Listing Image Hover Zoom ── */
+.card-img-top {
+    transition: transform 0.4s ease;
+}
+
+.card-img-top:hover {
+    transform: scale(1.05);
+}
