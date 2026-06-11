@@ -53,7 +53,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST') {
 
         if(mysqli_query($conn, $transaction_sql)) {
             mysqli_query($conn, "UPDATE ttm_listings SET status = 'sold' WHERE listing_id = $listing_id");
-            $success = "Purchase confirmed! Your transaction is now pending. The seller will contact you shortly.";
+            $success = "Purchase request submitted successfully! A transaction record has been created and is awaiting seller confirmation. Please contact the seller to arrange payment and delivery or collection.";
         } else {
             $error = "Something went wrong. Please try again.";
         }
