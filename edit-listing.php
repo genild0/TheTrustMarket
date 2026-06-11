@@ -146,7 +146,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST') {
                             <label class="form-label">Current Image</label>
                             <?php if($listing['image']): ?>
                             <div class="mb-2">
-                                <img src="/TheTrustMarket/images/<?php echo $listing['image']; ?>" style="max-height:150px;object-fit:contain;background:#f8f9fa;border-radius:8px;" class="img-fluid" alt="Current Image">
+                                <img src="/images/<?php echo $listing['image']; ?>" style="max-height:150px;object-fit:contain;background:#f8f9fa;border-radius:8px;" class="img-fluid" alt="Current Image">
                             </div>
                             <?php else: ?>
                             <p class="text-muted small">No image uploaded</p>
