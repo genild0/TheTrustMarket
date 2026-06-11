@@ -83,7 +83,7 @@ if($_SERVER['REQUEST_METHOD'] == 'POST') {
                 <div class="auth-card mb-4">
                     <h5 class="mb-4">Order Summary</h5>
                     <div class="d-flex align-items-center mb-3">
-                        <img src="<?php echo $listing['image'] ? '/TheTrustMarket/images/' . $listing['image'] : 'https://via.placeholder.com/100x80'; ?>" class="rounded me-3" style="width:100px;height:80px;object-fit:contain;background:#f8f9fa;" alt="Item">
+                        <img src="<?php echo $listing['image'] ? '/images/' . $listing['image'] : 'https://via.placeholder.com/100x80'; ?>" class="rounded me-3" style="width:100px;height:80px;object-fit:contain;background:#f8f9fa;" alt="Item">
                         <div>
                             <h6 class="mb-0"><?php echo $listing['title']; ?></h6>
                             <p class="mb-0 text-muted">Seller: <?php echo $listing['seller_name']; ?></p>
